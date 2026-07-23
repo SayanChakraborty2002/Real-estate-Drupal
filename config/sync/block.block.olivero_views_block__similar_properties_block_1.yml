@@ -1,0 +1,30 @@
+uuid: 9e73ac3a-f0f2-4dd1-8889-28b07d3e0cee
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.similar_properties
+  module:
+    - system
+    - views
+  theme:
+    - olivero
+id: olivero_views_block__similar_properties_block_1
+theme: olivero
+region: sidebar
+weight: 0
+provider: null
+plugin: 'views_block:similar_properties-block_1'
+settings:
+  id: 'views_block:similar_properties-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  context_mapping: {  }
+  views_label: ''
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/properties/*'

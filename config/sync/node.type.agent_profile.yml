@@ -1,0 +1,18 @@
+uuid: 4fad1fb1-dd2e-439d-ac15-690784729d59
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Agent Profile'
+type: agent_profile
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

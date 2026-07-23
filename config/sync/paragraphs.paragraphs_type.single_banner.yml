@@ -1,0 +1,10 @@
+uuid: b096d504-f072-4864-94cf-bada7b1d22ca
+langcode: en
+status: true
+dependencies: {  }
+id: single_banner
+label: 'Single Banner'
+icon_uuid: null
+icon_default: null
+description: 'Banner for a single image'
+behavior_plugins: {  }

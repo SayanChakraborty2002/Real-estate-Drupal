@@ -1,0 +1,23 @@
+uuid: c74de6ba-7162-4560-9c93-f252c82259fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.property_types
+  module:
+    - taxonomy
+id: listings
+label: Listings
+type: 'canonical_entities:taxonomy_term'
+pattern: '/listings/[term:name]'
+selection_criteria:
+  80b58189-f163-49fb-a9e1-d422fd469652:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      property_types: property_types
+selection_logic: and
+weight: -5
+relationships: {  }

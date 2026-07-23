@@ -1,0 +1,14 @@
+uuid: b155a345-80a2-4a71-bede-f739fcb68f07
+langcode: en
+status: true
+dependencies: {  }
+name: property_image
+label: 'Property Image'
+effects:
+  338ce23d-4fe5-400c-ab3c-1bc718f4e0bd:
+    uuid: 338ce23d-4fe5-400c-ab3c-1bc718f4e0bd
+    id: image_resize
+    weight: 1
+    data:
+      width: 150
+      height: 150

@@ -1,0 +1,8 @@
+uuid: 9176bd56-361b-4eb8-bb88-aee434dbd252
+langcode: en
+status: true
+dependencies: {  }
+id: image_gallery
+label: 'Image Gallery'
+revision: false
+description: null

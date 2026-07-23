@@ -1,0 +1,10 @@
+uuid: 7d00e91a-c4e2-4b3d-b321-f76caaddba7d
+langcode: en
+status: true
+dependencies: {  }
+id: multi_banner
+label: 'multi banner'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

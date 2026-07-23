@@ -1,0 +1,23 @@
+uuid: 4ef439a6-028a-44ce-b6be-e9b95d11966e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.property
+  module:
+    - node
+id: properties
+label: Properties
+type: 'canonical_entities:node'
+pattern: '/properties/[node:title]'
+selection_criteria:
+  c35e08f3-b0e3-4a55-9c03-ae407b117464:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      property: property
+selection_logic: and
+weight: -5
+relationships: {  }

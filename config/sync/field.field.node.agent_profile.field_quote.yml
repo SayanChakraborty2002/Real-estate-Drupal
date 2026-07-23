@@ -1,0 +1,19 @@
+uuid: 2c7e787f-ae54-4caf-84a9-19d6cd431743
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_quote
+    - node.type.agent_profile
+id: node.agent_profile.field_quote
+field_name: field_quote
+entity_type: node
+bundle: agent_profile
+label: Quote
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

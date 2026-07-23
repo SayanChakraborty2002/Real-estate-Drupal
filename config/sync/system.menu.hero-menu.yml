@@ -1,0 +1,8 @@
+uuid: 9a4aab0e-ec8b-4ab0-b6eb-c0b317475916
+langcode: en
+status: true
+dependencies: {  }
+id: hero-menu
+label: 'hero menu'
+description: ''
+locked: false

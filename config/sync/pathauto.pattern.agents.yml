@@ -1,0 +1,23 @@
+uuid: 3089c4ed-6355-4bde-aeaf-9fa27d32b65a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.agent_profile
+  module:
+    - node
+id: agents
+label: Agents
+type: 'canonical_entities:node'
+pattern: '/agents/[node:title]'
+selection_criteria:
+  729e570e-7308-492d-9eea-54e35e2d1e9d:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      agent_profile: agent_profile
+selection_logic: and
+weight: -5
+relationships: {  }

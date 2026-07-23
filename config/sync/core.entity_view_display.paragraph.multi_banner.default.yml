@@ -1,0 +1,37 @@
+uuid: 363e62c6-9e96-4942-b3e8-3df21dfe5d26
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.multi_banner.field_home_banner_image
+    - field.field.paragraph.multi_banner.field_link
+    - paragraphs.paragraphs_type.multi_banner
+  module:
+    - link
+id: paragraph.multi_banner.default
+targetEntityType: paragraph
+bundle: multi_banner
+mode: default
+content:
+  field_home_banner_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: slick
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

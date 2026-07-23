@@ -1,0 +1,8 @@
+uuid: 76a2bb45-c784-45d9-8bb2-7941bbfaebfe
+langcode: en
+status: true
+dependencies: {  }
+id: partners
+label: Partners
+revision: false
+description: null

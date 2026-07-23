@@ -1,0 +1,38 @@
+uuid: 0c99e515-4ef1-41e4-8c1b-33e6f98d30ed
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_property_image
+    - node.type.property
+  module:
+    - image
+id: node.property.field_property_image
+field_name: field_property_image
+entity_type: node
+bundle: property
+label: 'Property Image'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg webp'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

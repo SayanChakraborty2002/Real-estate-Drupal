@@ -1,0 +1,11 @@
+uuid: 2057a6bd-74cd-4d24-9911-8c74e3f3cbac
+langcode: en
+status: true
+dependencies:
+  module:
+    - media_gallery
+id: media_gallery.token
+label: Token
+description: null
+targetEntityType: media_gallery
+cache: true

@@ -1,0 +1,97 @@
+uuid: c9409d3b-cce0-4f05-bc56-c62305dc670c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.agent_profile.field_agent_banner
+    - field.field.node.agent_profile.field_gallery
+    - field.field.node.agent_profile.field_quote
+    - field.field.node.agent_profile.field_specialisation
+    - node.type.agent_profile
+  module:
+    - blazy
+    - ds
+    - entity_reference_revisions
+    - layout_builder
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+  ds:
+    layout:
+      id: layout_onecol
+      library: layout_discovery/onecol
+      disable_css: false
+      entity_classes: all_classes
+      settings:
+        label: ''
+    regions:
+      content:
+        - field_agent_banner
+        - node_title
+        - field_quote
+        - field_specialisation
+        - field_gallery
+        - node_link
+        - links
+    fields:
+      node_title:
+        plugin_id: node_title
+        weight: 1
+        label: hidden
+        formatter: default
+      node_link:
+        plugin_id: node_link
+        weight: 5
+        label: hidden
+        formatter: default
+id: node.agent_profile.teaser
+targetEntityType: node
+bundle: agent_profile
+mode: teaser
+content:
+  field_agent_banner:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_gallery:
+    type: blazy_entity
+    label: above
+    settings:
+      view_mode: media_library
+      grid: '3'
+      grid_medium: '2'
+      grid_small: '1'
+      style: column
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_quote:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_specialisation:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+hidden: {  }

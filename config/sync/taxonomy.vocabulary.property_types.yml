@@ -1,0 +1,9 @@
+uuid: 3d9ea6a9-05f2-4b9b-9a20-3f6f85d63e99
+langcode: en
+status: true
+dependencies: {  }
+name: 'Property types'
+vid: property_types
+description: null
+weight: 0
+new_revision: false

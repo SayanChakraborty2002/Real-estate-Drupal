@@ -1,0 +1,17 @@
+uuid: 9576550d-6707-444f-8bbc-7ebcb799169c
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+  enforced:
+    module:
+      - ds_extras
+      - node
+_core:
+  default_config_hash: 9KZ3WmwficPZQW4KRu0DdKX2V9A1Xiz5LFFm2NHg4_A
+id: node.revision
+label: Revision
+description: null
+targetEntityType: node
+cache: true

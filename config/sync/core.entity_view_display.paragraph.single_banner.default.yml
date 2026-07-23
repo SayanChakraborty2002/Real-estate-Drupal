@@ -1,0 +1,22 @@
+uuid: f21fffc3-8d2a-4f80-a17b-d95ed274d548
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.single_banner.field_banner_image
+    - paragraphs.paragraphs_type.single_banner
+id: paragraph.single_banner.default
+targetEntityType: paragraph
+bundle: single_banner
+mode: default
+content:
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: slick
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

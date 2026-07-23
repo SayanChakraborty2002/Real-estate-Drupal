@@ -1,0 +1,23 @@
+uuid: 16e850c1-b4f3-4157-a139-db1270ce87f2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:2f9d0687-2f52-470b-a6cd-5a522f64e78b'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: olivero_contacts
+theme: olivero
+region: footer_top
+weight: 0
+provider: null
+plugin: 'block_content:2f9d0687-2f52-470b-a6cd-5a522f64e78b'
+settings:
+  id: 'block_content:2f9d0687-2f52-470b-a6cd-5a522f64e78b'
+  label: 'Contacts Details'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

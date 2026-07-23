@@ -1,0 +1,29 @@
+uuid: e9cf26f7-8653-4be3-bb9f-4e7acd85d6fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_home_banner_image
+    - media.type.image
+    - paragraphs.paragraphs_type.multi_banner
+id: paragraph.multi_banner.field_home_banner_image
+field_name: field_home_banner_image
+entity_type: paragraph
+bundle: multi_banner
+label: 'Home Banner Image '
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

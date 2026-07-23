@@ -1,0 +1,27 @@
+uuid: 5c4bb221-342d-4ec1-ad7f-b46f781c706d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner_block
+    - field.field.block_content.banner_block.field_banner_imgae_for_block
+    - image.style.slick_media
+  module:
+    - image
+id: block_content.banner_block.default
+targetEntityType: block_content
+bundle: banner_block
+mode: default
+content:
+  field_banner_imgae_for_block:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: slick_media
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }
